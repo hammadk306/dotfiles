@@ -4,3 +4,4 @@ personal shell + editor config
 - note 20
 - note 60
 - note 91
+- note 88
