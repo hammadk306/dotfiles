@@ -6,3 +6,4 @@ personal shell + editor config
 - note 91
 - note 88
 - check 38
+- check 99
