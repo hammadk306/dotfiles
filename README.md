@@ -11,3 +11,4 @@ personal shell + editor config
 - note 82
 - check 32
 - check 84
+- check 17
