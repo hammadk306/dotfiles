@@ -21,3 +21,5 @@ personal shell + editor config
 - note 27
 - note 27
 - note 90
+- check 28
+- note 61
