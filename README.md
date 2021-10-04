@@ -26,3 +26,5 @@ personal shell + editor config
 - note 47
 - note 4
 - check 28
+- check 60
+- check 34
