@@ -28,3 +28,4 @@ personal shell + editor config
 - check 28
 - check 60
 - check 34
+- check 39
