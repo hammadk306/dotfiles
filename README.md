@@ -39,3 +39,4 @@ personal shell + editor config
 - check 49
 - note 59
 - check 32
+- note 26
