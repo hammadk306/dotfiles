@@ -42,3 +42,5 @@ personal shell + editor config
 - note 26
 - note 76
 - note 83
+- note 41
+- note 76
