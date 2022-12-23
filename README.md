@@ -54,3 +54,5 @@ personal shell + editor config
 - check 78
 - note 54
 - check 53
+- check 7
+- check 18
