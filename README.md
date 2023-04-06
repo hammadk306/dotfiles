@@ -61,3 +61,4 @@ personal shell + editor config
 - note 14
 - note 62
 - check 21
+- note 77
