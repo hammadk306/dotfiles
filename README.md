@@ -64,3 +64,4 @@ personal shell + editor config
 - note 77
 - note 63
 - check 40
+- check 60
